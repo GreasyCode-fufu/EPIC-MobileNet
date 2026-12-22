@@ -1,0 +1,39 @@
+{
+  "selected": "runs/epic/replayed_calibrated_combo",
+  "verified_configurations": 9,
+  "archived_used_percent": 54,
+  "mean_original_native": {
+    "macro_f1": 0.9643048463814179,
+    "overall_accuracy": 0.9641203703703703,
+    "auc_roc_macro": 0.9957641507630185,
+    "auc_pr_macro": 0.9919516416914363,
+    "balanced_accuracy": 0.9646505115255116,
+    "macro_specificity": 0.9820340177133655,
+    "kappa": 0.9460763610535949,
+    "mcc": 0.9461403290415022,
+    "forwards": 1.0
+  },
+  "mean_selected": {
+    "macro_f1": 0.983854130184324,
+    "overall_accuracy": 0.9837962962962963,
+    "auc_roc_macro": 0.9982551519189596,
+    "auc_pr_macro": 0.9965854160958081,
+    "balanced_accuracy": 0.9838853276353275,
+    "macro_specificity": 0.9918513486312399,
+    "kappa": 0.9756387442619551,
+    "mcc": 0.9756549675418197,
+    "forwards": 8.0
+  },
+  "mean_original_d4": {
+    "macro_f1": 0.9747024672911899,
+    "overall_accuracy": 0.9745370370370371,
+    "auc_roc_macro": 0.9973988583204361,
+    "auc_pr_macro": 0.9947299718454806,
+    "balanced_accuracy": 0.9748769748769749,
+    "macro_specificity": 0.9872146739130435,
+    "kappa": 0.9617231801318872,
+    "mcc": 0.9617479209920561,
+    "forwards": 8
+  },
+  "lean": "runs/epic/replayed_route"
+}

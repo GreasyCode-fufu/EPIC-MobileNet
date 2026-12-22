@@ -1,0 +1,22 @@
+{
+  "reason": "user_confirmed_metrics_and_requested_stop",
+  "recorded_asia_shanghai": "2026-12-08T15:47:17+08:00",
+  "used_percent_at_closeout": 54,
+  "window_minutes": 300,
+  "stopped_groups": [
+    "pool",
+    "group_head_retry",
+    "masks"
+  ],
+  "selected": "runs/epic/replayed_calibrated_combo",
+  "efficient": "runs/epic/replayed_route",
+  "verified_replay_configurations": 9,
+  "train_images": 2077,
+  "validation_images": 427,
+  "test_images": 576,
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

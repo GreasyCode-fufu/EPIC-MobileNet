@@ -1,0 +1,10 @@
+{
+  "seed": 44,
+  "mode": "free",
+  "checkpoint": "runs/epic/adapter/free/44/best.pth",
+  "sha256": "eaedea357781bb57216f3f0b2501dad971d47b8a023f2a9332990c89df60e2ab",
+  "init_checkpoint": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed44/mbv3_fz16_dce4m/model_best.pth",
+  "init_sha256": "b60110b6c757a6ec95615e18761c7095f0986a901f8a7d126c112dbbeb1ccfb9",
+  "epoch": 0,
+  "trainable_parameters": 2185056
+}

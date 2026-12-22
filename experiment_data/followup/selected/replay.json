@@ -1,0 +1,263 @@
+{
+  "42": {
+    "macro_f1": 0.9861498422689006,
+    "overall_accuracy": 0.9861111111111112,
+    "auc_roc_macro": 0.9981577633348184,
+    "auc_pr_macro": 0.9963854353255291,
+    "weighted_f1": 0.9860865584646749,
+    "balanced_accuracy": 0.9863053613053613,
+    "kappa": 0.9791213571117877,
+    "mcc": 0.9791391107345462,
+    "macro_precision": 0.9860273867693046,
+    "macro_recall": 0.9863053613053613,
+    "macro_sensitivity": 0.9863053613053613,
+    "macro_specificity": 0.9930464975845411,
+    "weighted_precision": 0.9860963408734528,
+    "weighted_recall": 0.9861111111111112,
+    "per_class": {
+      "Benign_lesions": {
+        "precision": 0.9854368932038835,
+        "recall": 0.9759615384615384,
+        "sensitivity": 0.9759615384615384,
+        "specificity": 0.9918478260869565,
+        "f1": 0.9806763285024154,
+        "npv": 0.9864864864864865,
+        "tp": 203,
+        "fp": 3,
+        "tn": 365,
+        "fn": 5,
+        "support": 208
+      },
+      "Malignant_lesions": {
+        "precision": 0.9829545454545454,
+        "recall": 0.9829545454545454,
+        "sensitivity": 0.9829545454545454,
+        "specificity": 0.9925,
+        "f1": 0.9829545454545454,
+        "npv": 0.9925,
+        "tp": 173,
+        "fp": 3,
+        "tn": 397,
+        "fn": 3,
+        "support": 176
+      },
+      "body_of_stomach_normal": {
+        "precision": 0.9896907216494846,
+        "recall": 1.0,
+        "sensitivity": 1.0,
+        "specificity": 0.9947916666666666,
+        "f1": 0.9948186528497409,
+        "npv": 1.0,
+        "tp": 192,
+        "fp": 2,
+        "tn": 382,
+        "fn": 0,
+        "support": 192
+      }
+    },
+    "confusion_matrix": [
+      [
+        203,
+        3,
+        2
+      ],
+      [
+        3,
+        173,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "auc_roc_per_class": {
+      "Benign_lesions": 0.9966685827759197,
+      "Malignant_lesions": 0.9979403409090909,
+      "body_of_stomach_normal": 0.9998643663194445
+    },
+    "auc_pr_per_class": {
+      "Benign_lesions": 0.9948910146385329,
+      "Malignant_lesions": 0.9945365049026256,
+      "body_of_stomach_normal": 0.9997287864354287
+    },
+    "max_probability_delta": 0.0,
+    "forwards": 8.0,
+    "routed": 0
+  },
+  "43": {
+    "macro_f1": 0.9809184812000762,
+    "overall_accuracy": 0.9809027777777778,
+    "auc_roc_macro": 0.998371067951146,
+    "auc_pr_macro": 0.9967965054432343,
+    "weighted_f1": 0.980878833515501,
+    "balanced_accuracy": 0.9810727466977466,
+    "kappa": 0.9712918660287081,
+    "mcc": 0.9713094776855804,
+    "macro_precision": 0.9807971113395997,
+    "macro_recall": 0.9810727466977466,
+    "macro_sensitivity": 0.9810727466977466,
+    "macro_specificity": 0.9904393115942028,
+    "weighted_precision": 0.9808890501451306,
+    "weighted_recall": 0.9809027777777778,
+    "per_class": {
+      "Benign_lesions": {
+        "precision": 0.9805825242718447,
+        "recall": 0.9711538461538461,
+        "sensitivity": 0.9711538461538461,
+        "specificity": 0.9891304347826086,
+        "f1": 0.9758454106280192,
+        "npv": 0.9837837837837838,
+        "tp": 202,
+        "fp": 4,
+        "tn": 364,
+        "fn": 6,
+        "support": 208
+      },
+      "Malignant_lesions": {
+        "precision": 0.9772727272727273,
+        "recall": 0.9772727272727273,
+        "sensitivity": 0.9772727272727273,
+        "specificity": 0.99,
+        "f1": 0.9772727272727273,
+        "npv": 0.99,
+        "tp": 172,
+        "fp": 4,
+        "tn": 396,
+        "fn": 4,
+        "support": 176
+      },
+      "body_of_stomach_normal": {
+        "precision": 0.9845360824742269,
+        "recall": 0.9947916666666666,
+        "sensitivity": 0.9947916666666666,
+        "specificity": 0.9921875,
+        "f1": 0.9896373056994819,
+        "npv": 0.9973821989528796,
+        "tp": 191,
+        "fp": 3,
+        "tn": 381,
+        "fn": 1,
+        "support": 192
+      }
+    },
+    "confusion_matrix": [
+      [
+        202,
+        4,
+        2
+      ],
+      [
+        3,
+        172,
+        1
+      ],
+      [
+        1,
+        0,
+        191
+      ]
+    ],
+    "auc_roc_per_class": {
+      "Benign_lesions": 0.9972956730769231,
+      "Malignant_lesions": 0.9982244318181819,
+      "body_of_stomach_normal": 0.9995930989583333
+    },
+    "auc_pr_per_class": {
+      "Benign_lesions": 0.996080988630631,
+      "Malignant_lesions": 0.995125949430282,
+      "body_of_stomach_normal": 0.99918257826879
+    },
+    "max_probability_delta": 0.0,
+    "forwards": 8.0,
+    "routed": 0
+  },
+  "44": {
+    "macro_f1": 0.9844940670839951,
+    "overall_accuracy": 0.984375,
+    "auc_roc_macro": 0.9982366244709145,
+    "auc_pr_macro": 0.9965743075186607,
+    "weighted_f1": 0.9843707371764925,
+    "balanced_accuracy": 0.9842778749028748,
+    "kappa": 0.9765030096453695,
+    "mcc": 0.9765163142053325,
+    "macro_precision": 0.9847398692832807,
+    "macro_recall": 0.9842778749028748,
+    "macro_sensitivity": 0.9842778749028748,
+    "macro_specificity": 0.9920682367149758,
+    "weighted_precision": 0.9843946139470998,
+    "weighted_recall": 0.984375,
+    "per_class": {
+      "Benign_lesions": {
+        "precision": 0.9760765550239234,
+        "recall": 0.9807692307692307,
+        "sensitivity": 0.9807692307692307,
+        "specificity": 0.9864130434782609,
+        "f1": 0.9784172661870504,
+        "npv": 0.989100817438692,
+        "tp": 204,
+        "fp": 5,
+        "tn": 363,
+        "fn": 4,
+        "support": 208
+      },
+      "Malignant_lesions": {
+        "precision": 0.9885057471264368,
+        "recall": 0.9772727272727273,
+        "sensitivity": 0.9772727272727273,
+        "specificity": 0.995,
+        "f1": 0.9828571428571428,
+        "npv": 0.9900497512437811,
+        "tp": 172,
+        "fp": 2,
+        "tn": 398,
+        "fn": 4,
+        "support": 176
+      },
+      "body_of_stomach_normal": {
+        "precision": 0.9896373056994818,
+        "recall": 0.9947916666666666,
+        "sensitivity": 0.9947916666666666,
+        "specificity": 0.9947916666666666,
+        "f1": 0.9922077922077923,
+        "npv": 0.9973890339425587,
+        "tp": 191,
+        "fp": 2,
+        "tn": 382,
+        "fn": 1,
+        "support": 192
+      }
+    },
+    "confusion_matrix": [
+      [
+        204,
+        2,
+        2
+      ],
+      [
+        4,
+        172,
+        0
+      ],
+      [
+        1,
+        0,
+        191
+      ]
+    ],
+    "auc_roc_per_class": {
+      "Benign_lesions": 0.9969168060200668,
+      "Malignant_lesions": 0.9979829545454546,
+      "body_of_stomach_normal": 0.9998101128472222
+    },
+    "auc_pr_per_class": {
+      "Benign_lesions": 0.9952324941940555,
+      "Malignant_lesions": 0.9948720317722045,
+      "body_of_stomach_normal": 0.9996183965897225
+    },
+    "max_probability_delta": 0.0,
+    "forwards": 8.0,
+    "routed": 0
+  }
+}

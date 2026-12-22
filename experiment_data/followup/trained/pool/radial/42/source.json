@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "mode": "radial",
+  "checkpoint": "runs/epic/pool/radial/42/best.pth",
+  "sha256": "106a589d039439e2d80909f39898934b8b2aa11bb54cce61eca17ce2faaada95",
+  "epoch": 2,
+  "original": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed42/mbv3_fz16_dce4m/model_best.pth",
+  "original_sha256": "c21ca0c05ef2594e655999426d5f2f325db12e5147f2170e6252e34c79cb3fbc",
+  "head_sha256": "a3fc43ef29d239c5dc30e4c2bddc28d3d8454679d334de80dbe761ec11c43748",
+  "teacher_recipe": "runs/epic/replayed_orbit_4/manifest.json",
+  "fov_gates": [
+    0.06340251117944717,
+    -0.008105361834168434,
+    -0.004736852366477251,
+    -0.00604076124727726
+  ]
+}

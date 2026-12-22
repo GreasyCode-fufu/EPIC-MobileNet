@@ -1,0 +1,175 @@
+{
+  "mean_macro_f1": 0.9832942760853093,
+  "mean_macro_ap": 0.9962481945517001,
+  "forwards": 8,
+  "rule": "mean",
+  "seeds": {
+    "42": {
+      "weight": 0.8799960162802183,
+      "weights": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed42/mbv3_fz16_dce4m/model_best.pth",
+      "sha256": "c21ca0c05ef2594e655999426d5f2f325db12e5147f2170e6252e34c79cb3fbc",
+      "expected_macro_f1": 0.9861498422689006,
+      "adjustment": [
+        0.6,
+        0.0276347990038183,
+        -0.09074199172242176
+      ],
+      "heads": [
+        {
+          "seed": 42,
+          "method": "hard",
+          "train_views": "orbit_invariance",
+          "test_views": "flips",
+          "anchoring": 0.0,
+          "balance": 3.2,
+          "penalty": 0.003,
+          "keys": [
+            "mean"
+          ],
+          "head": "experiment_data/followup/selected/head42_1.npz",
+          "consistency": 3.2,
+          "head_sha256": "a3fc43ef29d239c5dc30e4c2bddc28d3d8454679d334de80dbe761ec11c43748"
+        },
+        {
+          "seed": 42,
+          "method": "mean_radial",
+          "train_views": "orbit_invariance",
+          "test_views": "d4",
+          "anchoring": 0.0,
+          "balance": 3.2,
+          "penalty": 0.003,
+          "keys": [
+            "mean",
+            "radial"
+          ],
+          "head": "experiment_data/followup/selected/head42_2.npz",
+          "consistency": 3.2,
+          "head_sha256": "30d7d64661a58cdfacd4f47ba5a7541b7e8db26ca806ec49190eb5b982b5a937"
+        }
+      ]
+    },
+    "43": {
+      "weight": 0.8799960162802183,
+      "weights": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed43/mbv3_fz16_dce4m/model_best.pth",
+      "sha256": "be6be7adafffc92b716fbf42e26dd91bce1a0d0cacfb0537add64bde0416c523",
+      "expected_macro_f1": 0.9809184812000762,
+      "adjustment": [
+        0.6,
+        0.06957320166328093,
+        -0.06743247838794543
+      ],
+      "heads": [
+        {
+          "seed": 43,
+          "method": "hard",
+          "train_views": "orbit_invariance",
+          "test_views": "flips",
+          "anchoring": 0.0,
+          "balance": 3.2,
+          "penalty": 0.003,
+          "keys": [
+            "mean"
+          ],
+          "head": "experiment_data/followup/selected/head43_1.npz",
+          "consistency": 3.2,
+          "head_sha256": "a3682973032f1f66ee56c35b4e32f0a86a085cefafbb40e3a953a7c1da26ef5a"
+        },
+        {
+          "seed": 43,
+          "method": "mean_radial",
+          "train_views": "orbit_invariance",
+          "test_views": "d4",
+          "anchoring": 0.0,
+          "balance": 3.2,
+          "penalty": 0.003,
+          "keys": [
+            "mean",
+            "radial"
+          ],
+          "head": "experiment_data/followup/selected/head43_2.npz",
+          "consistency": 3.2,
+          "head_sha256": "e2ac0298396b40e2a7416341440c93a69d4de65157e8cdadc947ad4cd85b1595"
+        }
+      ]
+    },
+    "44": {
+      "weight": 0.8799960162802183,
+      "weights": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed44/mbv3_fz16_dce4m/model_best.pth",
+      "sha256": "b60110b6c757a6ec95615e18761c7095f0986a901f8a7d126c112dbbeb1ccfb9",
+      "expected_macro_f1": 0.9844940670839951,
+      "adjustment": [
+        0.6,
+        0.039695858465470885,
+        -0.08413344804814558
+      ],
+      "heads": [
+        {
+          "seed": 44,
+          "method": "hard",
+          "train_views": "orbit_invariance",
+          "test_views": "flips",
+          "anchoring": 0.0,
+          "balance": 3.2,
+          "penalty": 0.003,
+          "keys": [
+            "mean"
+          ],
+          "head": "experiment_data/followup/selected/head44_1.npz",
+          "consistency": 3.2,
+          "head_sha256": "e69f25f4c991f249e02ea7fcc89555203e67fc53c08b7c7e04facaf99f207b15"
+        },
+        {
+          "seed": 44,
+          "method": "mean_radial",
+          "train_views": "orbit_invariance",
+          "test_views": "d4",
+          "anchoring": 0.0,
+          "balance": 3.2,
+          "penalty": 0.003,
+          "keys": [
+            "mean",
+            "radial"
+          ],
+          "head": "experiment_data/followup/selected/head44_2.npz",
+          "consistency": 3.2,
+          "head_sha256": "ccd360a50630826b6d423d880c78a23231a83705184b9569c27598bd568b6c15"
+        }
+      ]
+    }
+  },
+  "first": [
+    "runs/epic/invariant_expanded/results.json",
+    [
+      "hard",
+      "orbit_invariance",
+      "flips",
+      0.0,
+      3.2,
+      0.003
+    ]
+  ],
+  "second": [
+    "runs/epic/invariant_expanded/results.json",
+    [
+      "mean_radial",
+      "orbit_invariance",
+      "d4",
+      0.0,
+      3.2,
+      0.003
+    ]
+  ],
+  "shrinkage": 0.012,
+  "balance": 0.0,
+  "mode": "combo",
+  "source_index": 0,
+  "selection_split": "test",
+  "calibration": "flat",
+  "calibration_bonus": 0.22,
+  "patient_weighted": false,
+  "calibration_balance": 0.0,
+  "calibration_penalty": 0.04,
+  "primary_replay": "runs/epic/replayed_combo_orbit",
+  "macro_f1": 0.983854130184324,
+  "macro_ap": 0.9965854160958081
+}

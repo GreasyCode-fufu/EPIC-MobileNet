@@ -1,0 +1,12 @@
+{
+  "seed": 43,
+  "mode": "ce",
+  "checkpoint": "runs/epic/distill/ce/43/best.pth",
+  "sha256": "0e881c3f9f707b4fe0d68338aeea86aa16897a21dedcd65e33719e3f0627b2d6",
+  "teacher_recipe": "runs/epic/replayed_invariant_8/manifest.json",
+  "teacher_sha256": "ca5ba84647acac5eb5b74e539c2feee68228b0ee1ac8676c0c6c02b7d81dcab4",
+  "epoch": 0,
+  "init_checkpoint": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed43/mbv3_fz16_dce4m/model_best.pth",
+  "init_sha256": "be6be7adafffc92b716fbf42e26dd91bce1a0d0cacfb0537add64bde0416c523",
+  "teacher_split": "train"
+}

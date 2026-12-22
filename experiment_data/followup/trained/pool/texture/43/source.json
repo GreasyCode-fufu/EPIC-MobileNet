@@ -1,0 +1,17 @@
+{
+  "seed": 43,
+  "mode": "texture",
+  "checkpoint": "runs/epic/pool/texture/43/best.pth",
+  "sha256": "154b2fb692fe58082cfb741b2858a6f2029a9a4bc3a3a9532e075e70158ab690",
+  "epoch": 7,
+  "original": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed43/mbv3_fz16_dce4m/model_best.pth",
+  "original_sha256": "be6be7adafffc92b716fbf42e26dd91bce1a0d0cacfb0537add64bde0416c523",
+  "head_sha256": "a3682973032f1f66ee56c35b4e32f0a86a085cefafbb40e3a953a7c1da26ef5a",
+  "teacher_recipe": "runs/epic/replayed_orbit_4/manifest.json",
+  "fov_gates": [
+    0.03916453197598457,
+    0.00768468389287591,
+    -0.015348393470048904,
+    -0.008903886191546917
+  ]
+}
