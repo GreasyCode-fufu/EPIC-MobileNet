@@ -1,5 +1,9 @@
 # EPIC-MobileNet: Evidence-Preserving, FOV-Integrated, Orbit-Consistent Convex Network for CLE Diagnosis
 
+[CLE 消融实验与 AI 写作指南](SCI_Ablation_CLE/README.md) · [中文总结](SCI_Ablation_CLE/EPIC-MobileNet消融实验总结.md) · [源码核验](SCI_Ablation_CLE/source_audit.csv)
+
+历史三种子双头、五种子复核和事后追加单头请分开引用。
+
 [![Task](https://img.shields.io/badge/Task-CLE%20Gastric%20Diagnosis-blue)](#1-overview--evolution-from-baseline-to-optimal-method)
 [![Backbone](https://img.shields.io/badge/Baseline-MobileNetV3--Large-lightgrey)](models/MobileNetV3.py)
 [![Params](https://img.shields.io/badge/Params-2.98M%20(-29.3%25)-success)](#2-main-experimental-results-cle-test-576-images)

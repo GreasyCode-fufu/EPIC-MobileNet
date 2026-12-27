@@ -1,0 +1,13 @@
+seed,method,changed_predictions,max_probability_delta
+42,original_native,0,0.0009495664571833595
+42,original_d4,0,0.0
+42,combo_raw(mean4+radial8),0,0.004887366360592171
+42,full(校准combo),0,0.008682125573281851
+43,original_native,0,0.0015764852934021523
+43,original_d4,0,0.0
+43,combo_raw(mean4+radial8),0,0.0033095781950400194
+43,full(校准combo),0,0.005130966051363095
+44,original_native,0,0.005256840562690157
+44,original_d4,0,0.0
+44,combo_raw(mean4+radial8),0,0.00468356524616198
+44,full(校准combo),0,0.0074352669457937726

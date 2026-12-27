@@ -1,0 +1,252 @@
+{
+  "mode": "real",
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "feature_keys": [
+      "mean",
+      "radial"
+    ],
+    "feature_views": 8,
+    "feature_dtype": "float32",
+    "view_order": "D4 indices 0..7: view(x,i); if i>=4 transpose(-1,-2); if i&1 flip(-1); if i&2 flip(-2)",
+    "groups": {
+      "native": [
+        0
+      ],
+      "flips": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "d4": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "rows": [
+      "original_native",
+      "original_d4",
+      "mean_eta0_d4",
+      "mean_eta3.2_d4",
+      "radial_eta3.2_d4",
+      "mean_eta3.2_flips",
+      "combo_raw(mean4+radial8)",
+      "full(校准combo)"
+    ],
+    "penalty": 0.003,
+    "anchoring": 0.0,
+    "eta": 3.2,
+    "head_specs": {
+      "mean_eta0": {
+        "method": "hard",
+        "keys": [
+          "mean"
+        ],
+        "consistency": 0.0,
+        "penalty": 0.003,
+        "anchoring": 0.0,
+        "test_d4": "d4",
+        "test_flips": "flips"
+      },
+      "mean_eta3.2": {
+        "method": "hard",
+        "keys": [
+          "mean"
+        ],
+        "consistency": 3.2,
+        "penalty": 0.003,
+        "anchoring": 0.0,
+        "test_d4": "d4",
+        "test_flips": "flips"
+      },
+      "radial_eta3.2": {
+        "method": "mean_radial",
+        "keys": [
+          "mean",
+          "radial"
+        ],
+        "consistency": 3.2,
+        "penalty": 0.003,
+        "anchoring": 0.0,
+        "test_d4": "d4",
+        "test_flips": "flips"
+      }
+    },
+    "fusion": {
+      "rule": "mean",
+      "shrinkage": 0.012,
+      "balance": 0.0,
+      "bounds": [
+        0.12,
+        0.88
+      ]
+    },
+    "calibration": {
+      "family": "flat",
+      "bonus": 0.22,
+      "balance": 0.0,
+      "penalty": 0.04,
+      "patient_weighted": false
+    },
+    "row_specs": {
+      "original_native": {
+        "kind": "original",
+        "views": "native",
+        "view_ids": [
+          0
+        ]
+      },
+      "original_d4": {
+        "kind": "original",
+        "views": "d4",
+        "view_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "mean_eta0_d4": {
+        "kind": "head",
+        "head": "mean_eta0",
+        "keys": [
+          "mean"
+        ],
+        "consistency": 0.0,
+        "penalty": 0.003,
+        "anchoring": 0.0,
+        "test_views": "d4",
+        "view_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "mean_eta3.2_d4": {
+        "kind": "head",
+        "head": "mean_eta3.2",
+        "keys": [
+          "mean"
+        ],
+        "consistency": 3.2,
+        "penalty": 0.003,
+        "anchoring": 0.0,
+        "test_views": "d4",
+        "view_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "radial_eta3.2_d4": {
+        "kind": "head",
+        "head": "radial_eta3.2",
+        "keys": [
+          "mean",
+          "radial"
+        ],
+        "consistency": 3.2,
+        "penalty": 0.003,
+        "anchoring": 0.0,
+        "test_views": "d4",
+        "view_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "mean_eta3.2_flips": {
+        "kind": "head",
+        "head": "mean_eta3.2",
+        "keys": [
+          "mean"
+        ],
+        "consistency": 3.2,
+        "penalty": 0.003,
+        "anchoring": 0.0,
+        "test_views": "flips",
+        "view_ids": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "combo_raw(mean4+radial8)": {
+        "kind": "fusion",
+        "left": "mean_eta3.2_flips",
+        "right": "radial_eta3.2_d4",
+        "rule": "mean",
+        "shrinkage": 0.012,
+        "balance": 0.0,
+        "fit_split": "val"
+      },
+      "full(校准combo)": {
+        "kind": "calibration",
+        "base": "combo_raw(mean4+radial8)",
+        "family": "flat",
+        "bonus": 0.22,
+        "balance": 0.0,
+        "penalty": 0.04,
+        "patient_weighted": false,
+        "fit_split": "val"
+      }
+    },
+    "weights_base": "/data/cle/auto/ZCode/Classification/weights_cle_ac_v1_r6/mbv3_fz16_dce4m_seed42/mbv3_fz16_dce4m/model_best.pth",
+    "recipe_sha256": {
+      "42": "c21ca0c05ef2594e655999426d5f2f325db12e5147f2170e6252e34c79cb3fbc",
+      "43": "be6be7adafffc92b716fbf42e26dd91bce1a0d0cacfb0537add64bde0416c523",
+      "44": "b60110b6c757a6ec95615e18761c7095f0986a901f8a7d126c112dbbeb1ccfb9"
+    },
+    "test_used_for_fitting": false
+  },
+  "rows": [
+    "original_native",
+    "original_d4",
+    "mean_eta0_d4",
+    "mean_eta3.2_d4",
+    "radial_eta3.2_d4",
+    "mean_eta3.2_flips",
+    "combo_raw(mean4+radial8)",
+    "full(校准combo)"
+  ],
+  "seeds_requested": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ]
+}

@@ -1,5 +1,9 @@
 # CLAUDE.md — AI Guide for Understanding EPIC-MobileNet & Writing the SCI Paper
 
+[CLE 消融实验与 AI 写作指南](SCI_Ablation_CLE/README.md) · [中文总结](SCI_Ablation_CLE/EPIC-MobileNet消融实验总结.md) · [源码核验](SCI_Ablation_CLE/source_audit.csv)
+
+历史三种子双头、五种子复核和事后追加单头请分开引用。
+
 This repository contains the complete implementation, intermediate ablation controls, fitted lightweight convex heads, and full experimental datasets for **EPIC-MobileNet** (**E**vidence-**P**reserving, FOV-**I**ntegrated, Orbit-**C**onsistent **C**onvex-head MobileNet) on **Confocal Laser Endomicroscopy (CLE)** gastric mucosal three-class diagnosis (`Benign_lesions`, `Malignant_lesions`, `body_of_stomach_normal`).
 
 If you are an AI assistant helping the author analyze the method, verify equations, plot figures, or write an **SCI paper**, read these rules first.

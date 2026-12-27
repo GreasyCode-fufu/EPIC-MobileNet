@@ -1,5 +1,9 @@
 # AGENTS.md — AI Assistant Entrypoint
 
+[CLE 消融实验与 AI 写作指南](SCI_Ablation_CLE/README.md) · [中文总结](SCI_Ablation_CLE/EPIC-MobileNet消融实验总结.md) · [源码核验](SCI_Ablation_CLE/source_audit.csv)
+
+历史三种子双头、五种子复核和事后追加单头请分开引用。
+
 All AI coding and academic-writing agents (Claude Code, Codex, Cursor, Windsurf, Copilot, Antigravity) working on this repository should first read:
 
 1. **[CLAUDE.md](CLAUDE.md)** — Critical rules distinguishing the **MobileNetV3-Large Baseline**, the **Adopted Optimal EPIC-MobileNet Architecture**, and **Rejected/Ablation Control Modules**, plus protocol rigor notes.
